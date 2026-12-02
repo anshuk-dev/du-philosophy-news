@@ -3,8 +3,8 @@
 > **100% Free Automated Tracker** with deep PDF extraction for Philosophy Guest Faculty, Ad-hoc Panels, and Permanent Assistant Professor vacancies across all Delhi University colleges.
 
 [![DU Philosophy Vacancy Tracker](https://github.com/actions/workflows/du_philosophy_alert.yml/badge.svg)](https://github.com/actions/workflows/du_philosophy_alert.yml)
-**Last Checked:** `01 Dec 2026, 11:27 AM IST`  
-**Total Active Notices Tracked:** `0`  
+**Last Checked:** `02 Dec 2026, 12:36 PM IST`  
+**Total Active Notices Tracked:** `1`  
 **Direct Email Alerts to:** `anshu.philosophy@gmail.com`
 
 ---
@@ -13,7 +13,7 @@
 
 | # | College & Post Type | Advertisement Title | Vacancies & Category | Interview Date & Time | Venue / Location | Official Links |
 |---|---|---|---|---|---|---|
-| - | - | *No active notices currently* | - | - | - | - |
+| 1 | **Faculty of Technology (FOT)**<br>`Faculty Notice / Advertisement` | Advt. No. R&P/327/2026 dt. 01.12.2026 for the various Non - Teaching Post - Faculty of Technology (FOT) | **Multiple Teaching Posts**<br>Category: `UR / OBC / SC / ST / EWS` | 🗓️ **Apply Online Before Last Date**<br>⏰ Online Colrec Portal | 📍 Faculty of Technology (FOT) / Central Portal | -<br>[🔗 Verification Page](https://www.du.ac.in/index.php?mact=News,cntnt01,detail,0&cntnt01articleid=19311&cntnt01returnid=219) |
 
 ---
 
