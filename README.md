@@ -3,7 +3,7 @@
 > **100% Free Automated Tracker** with deep PDF extraction for Philosophy Guest Faculty, Ad-hoc Panels, and Permanent Assistant Professor vacancies across all Delhi University colleges.
 
 [![DU Philosophy Vacancy Tracker](https://github.com/actions/workflows/du_philosophy_alert.yml/badge.svg)](https://github.com/actions/workflows/du_philosophy_alert.yml)
-**Last Checked:** `04 Dec 2026, 11:42 PM IST`  
+**Last Checked:** `05 Dec 2026, 05:50 PM IST`  
 **Total Active Notices Tracked:** `1`  
 **Direct Email Alerts to:** `anshu.philosophy@gmail.com`
 
